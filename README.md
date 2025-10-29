@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Recipe Ideas App
 
 React app that searches recipes by ingredient using TheMealDB API.
@@ -17,3 +18,7 @@ React app that searches recipes by ingredient using TheMealDB API.
 - Search by ingredient (e.g., chicken, egg).
 - Click a result to view ingredients & instructions.
 - Optional exclude ingredient field to avoid recipes containing an ingredient.
+=======
+# recipe-searcher
+A React-based Recipe Ideas app that searches meals by ingredients using TheMealDB API.
+>>>>>>> a27a7870c4385a2335ab42ea01fec7aa7996668c
